@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Registration - MedCare</title>
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <h2 class="logo">MedCare</h2>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="register.html" class="active">REGISTER</a></li>
+            <li><a href="service.html">SERVICE</a></li>
+            <li><a href="doctor.html">DOCTOR</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="appointment.html">APPOINTMENT</a></li>
+        </ul>
+    </nav>
+    <a href="login.html" class="login">Login</a>
+</header>
+
+<!-- Registration Form -->
+<section class="register">
+    <div class="container">
+        <h2>Patient Registration</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" placeholder="Enter your address" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Register</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
